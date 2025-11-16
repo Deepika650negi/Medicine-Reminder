@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medicine Reminder</title>
+  <link rel="stylesheet" href="Medicine.css" />
+</head>
+<body>
+  <div class="container">
+
+    <h1 class="title">💊 Medicine Reminder</h1>
+
+    <div class="card">
+      <input type="text" id="medName" placeholder="Enter medicine name..." />
+
+      <input type="time" id="medTime" />
+
+      <button id="addBtn">Add Reminder</button>
+    </div>
+
+    <h2 class="sub">Your Reminders</h2>
+    <ul id="list"></ul>
+
+  </div>
+
+  <!-- Reminder Popup -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <div class="pill"></div>
+      <p id="popupText"></p>
+    </div>
+  </div>
+  <div id="topNotify" class="top-notify">
+  <p id="topNotifyText"></p>
+</div>
+
+
+  <script src="Medicine.js"></script>
+</body>
+</html>
